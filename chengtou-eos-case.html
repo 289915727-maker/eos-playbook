@@ -114,20 +114,22 @@ b.hl{color:var(--navy);font-weight:700}
 
 /* 流程图 */
 .flow{margin:24px 0;overflow-x:auto;padding:4px 0 8px}
-.flow-track{display:flex;gap:0;min-width:720px}
-.fstep{flex:1;position:relative;text-align:center;padding:0 6px}
+.flow-track{display:flex;align-items:stretch;gap:0;min-width:840px}
+.fstep{flex:1 1 0;position:relative;text-align:center;padding:0 4px;display:flex}
 .fstep .box{
   background:var(--card);border:1.5px solid var(--line);border-radius:12px;
-  padding:14px 10px;min-height:88px;display:flex;flex-direction:column;
+  padding:14px 8px;min-height:92px;display:flex;flex-direction:column;
   align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(15,42,74,.05);
+  width:100%;box-sizing:border-box;
 }
-.fstep .box .k{font-size:12px;font-weight:800;color:#b06a07;letter-spacing:1px;margin-bottom:4px}
-.fstep .box .t{font-size:13.5px;color:var(--navy);font-weight:700;line-height:1.45}
+.fstep .box .k{font-size:12px;font-weight:800;color:#b06a07;letter-spacing:.5px;margin-bottom:5px;white-space:nowrap}
+.fstep .box .t{font-size:13px;color:var(--navy);font-weight:700;line-height:1.4;white-space:nowrap}
 .fstep.hot .box{background:linear-gradient(135deg,#12395b,#1b4f7a);border-color:var(--navy)}
 .fstep.hot .box .k{color:#f6b73c}
 .fstep.hot .box .t{color:#fff}
 .fstep .arrow{
-  position:absolute;top:44px;right:-12px;font-size:20px;color:#c9a86a;font-weight:700;z-index:2;
+  position:absolute;top:50%;right:-10px;transform:translateY(-50%);
+  font-size:20px;color:#c9a86a;font-weight:700;z-index:2;line-height:1;
 }
 .fstep:last-child .arrow{display:none}
 .flow-tip{font-size:12px;color:#8a96a6;text-align:center;margin-top:6px}
@@ -244,7 +246,7 @@ footer .line{border-top:1px solid var(--line);padding-top:18px;margin-top:6px}
       <p>真正的转折，来自一次思路重构：既然设备 EOS 导致维保无法续约，而客户又必须花钱做维保、还要合规——<b class="hl">能不能把这笔维保预算，直接用来换新设备？</b></p>
       <p>这个想法能落地，靠三个关键动作：</p>
       <ul>
-        <li><b class="hl">动作一 · 精准洞察、提出共赢方案：</b>对人物链条做清晰精准的洞察——看清 3 方需求、1 方阻力，「换新」共赢方案一提出，即获 3 方认可、达成共识。</li>
+        <li><b class="hl">动作一 · 精准洞察、提出共赢方案：</b>先看清人物链条里三方各要什么——<b class="hl">总包（运营商）</b>要保住整体包份额与预算、<b class="hl">使用方（云机房 IT）</b>要安全效果与信创合规、<b class="hl">决策方（科信部及高层）</b>要降本增效与信创验收，唯一阻力是<b class="hl">借历史矛盾暗中施压的竞争对手</b>。一套「换新」方案让三方各取所需：总包锁住份额、使用方拿到新设备、决策方零增预算达成合规——三方利益同向、无需相互妥协，共识自然一拍即合。</li>
         <li><b class="hl">动作二 · 打通关系、处置风险：</b>总包内部两条线，搞定更有决策权的一方，及时互通内部动态、快速阻断搅局；预判二级单位可能向使用方施压，提前告知使用方「这是集团总部决策」并给应对话术；通过客户关系讲清「安全风险+合规验收」的利害，取得副总裁拍板背书——「安全效果优先，项目可以提前执行」。有了高层背书再向下下达指令，基层阻力大幅降低。</li>
         <li><b class="hl">动作三 · 提前封堵对手话术：</b>针对敌视我方、试图影响总包内部的对手，主动向使用侧同步换新方案，并备好回应口径——「深信服已全面更新信创设备」。对手质疑时，使用侧自己就能挡回去，把攻击提前堵死。</li>
       </ul>
@@ -287,13 +289,13 @@ footer .line{border-top:1px solid var(--line);padding-top:18px;margin-top:6px}
   <h2>破局链路：一张图看懂 <span class="en">KEY FLOW</span></h2>
   <div class="flow">
     <div class="flow-track">
-      <div class="fstep"><div class="box"><div class="k">①</div><div class="t">维保死局<br>EOS无法续约</div></div><div class="arrow">→</div></div>
-      <div class="fstep"><div class="box"><div class="k">②</div><div class="t">重新定义题目<br>维保预算=换新预算</div></div><div class="arrow">→</div></div>
-      <div class="fstep hot"><div class="box"><div class="k">③ 关键</div><div class="t">合同条款制度化<br>停产/老化可换新</div></div><div class="arrow">→</div></div>
-      <div class="fstep"><div class="box"><div class="k">④</div><div class="t">自上而下<br>打通高层背书</div></div><div class="arrow">→</div></div>
-      <div class="fstep"><div class="box"><div class="k">⑤</div><div class="t">封堵对手<br>提前同步话术</div></div><div class="arrow">→</div></div>
-      <div class="fstep"><div class="box"><div class="k">⑥</div><div class="t">换新落地<br>8台→9台信创</div></div><div class="arrow">→</div></div>
-      <div class="fstep hot"><div class="box"><div class="k">⑦</div><div class="t">战略收益<br>锁定3年+1.4亿二期</div></div></div>
+      <div class="fstep"><div class="box"><div class="k">① 维保死局</div><div class="t">EOS 无法续约</div></div><div class="arrow">→</div></div>
+      <div class="fstep"><div class="box"><div class="k">② 重新定义</div><div class="t">维保 = 换新</div></div><div class="arrow">→</div></div>
+      <div class="fstep hot"><div class="box"><div class="k">③ 关键动作</div><div class="t">合同条款制度化</div></div><div class="arrow">→</div></div>
+      <div class="fstep"><div class="box"><div class="k">④ 自上而下</div><div class="t">打通高层背书</div></div><div class="arrow">→</div></div>
+      <div class="fstep"><div class="box"><div class="k">⑤ 封堵对手</div><div class="t">提前同步话术</div></div><div class="arrow">→</div></div>
+      <div class="fstep"><div class="box"><div class="k">⑥ 换新落地</div><div class="t">8 → 9 台</div></div><div class="arrow">→</div></div>
+      <div class="fstep hot"><div class="box"><div class="k">⑦ 战略收益</div><div class="t">3 年 + 1.4 亿</div></div></div>
     </div>
     <div class="flow-tip">横向滑动可查看完整链路</div>
   </div>
